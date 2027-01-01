@@ -1,0 +1,16 @@
+validation,fold,train_rows,validation_rows,group_overlap,train_groups,validation_groups
+Player_GroupKFold,1,408,102,0,408,102
+Player_GroupKFold,2,408,102,0,408,102
+Player_GroupKFold,3,408,102,0,408,102
+Player_GroupKFold,4,408,102,0,408,102
+Player_GroupKFold,5,408,102,0,408,102
+Team_GroupKFold,1,402,95,0,27,6
+Team_GroupKFold,2,393,104,0,26,7
+Team_GroupKFold,3,402,95,0,27,6
+Team_GroupKFold,4,394,103,0,26,7
+Team_GroupKFold,5,397,100,0,26,7
+Random_KFold,1,408,102,0,0,0
+Random_KFold,2,408,102,0,0,0
+Random_KFold,3,408,102,0,0,0
+Random_KFold,4,408,102,0,0,0
+Random_KFold,5,408,102,0,0,0
